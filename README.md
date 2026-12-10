@@ -2,7 +2,7 @@
 
 Report a lost or found item and the AI ranks the most likely matches, even when the descriptions use different words (e.g. "purse" vs "wallet").
 
-[![Open in Colab](http://colab.research.google.com/drive/1_msSfK2awsvuHDBLYFe8M_R9svANhSY8)]
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammdkhayyam/findit-ai-smart-lost-found/blob/main/FindIt_AI_Colab.ipynb)
 
 ## Features
 - Report lost / found items (optional photo)
